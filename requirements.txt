@@ -8,17 +8,17 @@ anyio==4.16.0
     # via
     #   fastapi
     #   starlette
-certifi==2026.10.23
+certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-fastapi==0.165.0
+fastapi==0.165.1
     # via script-station (pyproject.toml)
-idna==3.20
+idna==3.21
     # via
     #   anyio
     #   requests
-opentelemetry-api==1.45.2
+opentelemetry-api==1.45.3
     # via fastapi
 prompt-toolkit==3.0.53
     # via questionary
@@ -28,7 +28,7 @@ pydantic-core==2.50.5
     # via pydantic
 python-dotenv==1.2.4
     # via script-station (pyproject.toml)
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via script-station (pyproject.toml)
 questionary==2.1.1
     # via script-station (pyproject.toml)
@@ -55,5 +55,5 @@ urllib3==2.8.0
     # via
     #   script-station (pyproject.toml)
     #   requests
-wcwidth==0.9.4
+wcwidth==0.9.6
     # via prompt-toolkit
